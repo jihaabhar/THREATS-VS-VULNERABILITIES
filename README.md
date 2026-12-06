@@ -27,3 +27,13 @@ My simple check: To check, I ask myself, is this a weak point, or is it somethin
 | 8 | Criminals send a fake invoice by email. Inside the file there is ransomware. | Threat | Ransomware locks the files and asks for money. It is a direct attack. |
 | 9 | An employee uses "12345" as a password and there is no multi-factor authentication. | Vulnerability | The password is very weak, so hackers can guess it easily. |
 | 10 | Scammers put fake job ads on social media to get people's personal information. | Threat | It is social engineering. They trick people, not the computer. |
+
+## Summary
+
+In this lab, I explored the difference between a threat and a vulnerability. While the two terms are often used interchangeably, they describe different parts of the same problem.
+
+A threat is an active danger that can cause harm, such as a hacker, a phishing email, or ransomware. A vulnerability is a weakness in the system that allows that danger to succeed, such as a weak password, an outdated operating system, or a coding flaw.
+
+The key lesson is that neither one causes harm on its own. A threat cannot do damage without a vulnerability to exploit, and a vulnerability remains harmless until a threat discovers it. The real risk occurs when the two meet.
+
+My 10 examples demonstrate this pattern. Most of the vulnerabilities were caused by human error, such as default passwords or unpatched software. Most of the threats were deliberate attacks, such as phishing or DDoS. Understanding this difference is important because it tells us what to fix the vulnerability and what to defend against the threat.
